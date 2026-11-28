@@ -1,5 +1,118 @@
 export const blogPosts = [
     {
+        "id": 1038,
+        "slug": "weekly-ai-trend-pulse-the-rise-of-autonomous-agents-and-open-source-dominance-1795888614617",
+        "category": "Latest AI Analysis",
+        "title": "Weekly AI Trend Pulse: The Rise of Autonomous Agents and Open-Source Dominance",
+        "excerpt": "Stay ahead of the curve with TrendyFinder Pro's in-depth analysis of the week's most viral AI technologies, market shifts, and the surge of autonomous agentic workflows.",
+        "date": "Nov 28, 2026",
+        "readTime": "6 min read",
+        "image": "/blog-images/ai_weekly-ai-trend-pulse-the-rise-of-autonomous-agent.jpg",
+        "views": 259,
+        "hashtags": [
+            "#AITrends",
+            "#AutonomousAgents",
+            "#OpenSourceLLM",
+            "#TechAnalysis",
+            "#GenerativeAI"
+        ],
+        "content": [
+            {
+                "subtitle": "The Shift Toward Agentic Workflows",
+                "text": "This week saw a significant pivot from static LLM interactions to dynamic agentic workflows. Developers are increasingly leveraging frameworks like LangChain and CrewAI to build multi-agent systems that can autonomously browse the web, execute code, and perform complex reasoning tasks without constant human prompting. This transition marks the beginning of the 'Action' phase in generative AI, where models no longer just generate text but execute end-to-end business processes."
+            },
+            {
+                "subtitle": "Bar Chart: Daily Virality Volume",
+                "type": "chart",
+                "chartType": "bar",
+                "chartData": [
+                    {
+                        "label": "Monday",
+                        "value": 12500
+                    },
+                    {
+                        "label": "Tuesday",
+                        "value": 15400
+                    },
+                    {
+                        "label": "Wednesday",
+                        "value": 18900
+                    },
+                    {
+                        "label": "Thursday",
+                        "value": 22100
+                    },
+                    {
+                        "label": "Friday",
+                        "value": 19800
+                    },
+                    {
+                        "label": "Saturday",
+                        "value": 11200
+                    },
+                    {
+                        "label": "Sunday",
+                        "value": 9500
+                    }
+                ]
+            },
+            {
+                "subtitle": "Pie Chart: Bot vs Human Interaction",
+                "type": "chart",
+                "chartType": "pie",
+                "chartData": [
+                    {
+                        "category": "Verified Human",
+                        "value": 58
+                    },
+                    {
+                        "category": "Automated Bot",
+                        "value": 32
+                    },
+                    {
+                        "category": "Indeterminate/Hybrid",
+                        "value": 10
+                    }
+                ]
+            },
+            {
+                "subtitle": "Candlestick: Hourly Volatility",
+                "type": "chart",
+                "chartType": "candlestick",
+                "chartData": [
+                    {
+                        "time": "08:00",
+                        "open": 420,
+                        "high": 450,
+                        "low": 410,
+                        "close": 440
+                    },
+                    {
+                        "time": "12:00",
+                        "open": 440,
+                        "high": 480,
+                        "low": 435,
+                        "close": 470
+                    },
+                    {
+                        "time": "16:00",
+                        "open": 470,
+                        "high": 475,
+                        "low": 420,
+                        "close": 430
+                    },
+                    {
+                        "time": "20:00",
+                        "open": 430,
+                        "high": 460,
+                        "low": 425,
+                        "close": 455
+                    }
+                ]
+            }
+        ]
+    },
+    {
         "id": 1037,
         "slug": "weekly-ai-horizon-generative-agent-dominance-and-real-time-market-sentiment-1795280737257",
         "category": "Latest AI Analysis",
